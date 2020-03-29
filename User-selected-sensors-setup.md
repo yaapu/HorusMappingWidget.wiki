@@ -10,7 +10,7 @@ Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
 
 The script looks for a file with the same name of the configuration file but ending in **_sensors_maps.lua**.
 
-If the config file is modelname.cfg the lua file has to named modelname_sensors_maps.lua.
+If the config file is modelname_maps.cfg the lua file has to named modelname_sensors_maps.lua.
 
 File syntax is quite easy
 
@@ -44,7 +44,7 @@ local sensors = {
     0.2,        -- warning level (nil is do not use feature)
     0.4,        -- critical level (nil is do not use feature)
   }
-...
+-- add sensors up to sensor 10...
 [10]=  {
     "Celd",   -- label
     "Celd",     -- OpenTX sensor name
@@ -57,7 +57,7 @@ local sensors = {
     0.4,        -- critical level (nil is do not use feature)
   }
 }
-...
+
 ------------------------------------------------------
 -- the script can optionally look up values here
 -- for each sensor and display the corresponding text instead
@@ -75,5 +75,10 @@ local sensors = {
 -- 
 local lookups = {
 }
-...  
+
+collectgarbage()
+
+return {
+  sensors=sensors,lookups=lookups
+}
 `````
