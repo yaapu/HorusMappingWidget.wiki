@@ -12,6 +12,8 @@ The script looks for a file with the same name of the configuration file but end
 
 If the config file is modelname_maps.cfg the lua file has to named modelname_sensors_maps.lua.
 
+There's an example file [here](https://github.com/yaapu/HorusMappingWidget/blob/master/HORUS/SD/SCRIPTS/YAAPU/CFG/examples/yaapudev_sensors_maps.lua)
+
 File syntax is quite easy
 
 `````
