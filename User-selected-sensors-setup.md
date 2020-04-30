@@ -1,4 +1,4 @@
-10 User selected sensor values can be displayed on screen
+Up to 10 user slots con be used to show **sensors** or **timers** on screen
 - horizontally, from left to right 1,2,3,4,5,6
 - vertically from top to bottom 7,8,9,10
 
@@ -24,7 +24,7 @@ local sensors = {
   -- Sensor 1
 [1]=  {
     "Celm",   -- label
-    "Celm",     -- OpenTX sensor name
+    "Celm",     -- OpenTX sensor name, or timer name like timer2
     2,          -- precision: number of decimals 0,1,2
     "Vmin",         -- label for unit of measure
     1,          -- multiplier if < 1 than divides
@@ -37,7 +37,7 @@ local sensors = {
   -- Sensor 2
 [2]=  {
     "Celd",   -- label
-    "Celd",     -- OpenTX sensor name
+    "Celd",     -- OpenTX sensor name, or timer name like timer2
     2,          -- precision: number of decimals 0,1,2
     "Vdelta",         -- label for unit of measure
     1,          -- multiplier if < 1 than divides
@@ -49,7 +49,7 @@ local sensors = {
 -- add sensors up to sensor 10...
 [10]=  {
     "Celd",   -- label
-    "Celd",     -- OpenTX sensor name
+    "Celd",     -- OpenTX sensor name, or timer name like timer2
     2,          -- precision: number of decimals 0,1,2
     "Vdelta",         -- label for unit of measure
     1,          -- multiplier if < 1 than divides
