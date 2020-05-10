@@ -1,8 +1,9 @@
-![image](https://user-images.githubusercontent.com/30294218/65993331-4a553600-e491-11e9-94c5-acd237ef4455.png)
+![image](https://user-images.githubusercontent.com/30294218/76712734-946a6500-671b-11ea-9fbc-6c779cf4d0b5.png)
 
-[video setup instructions courtesy of Built from Home](http://bit.ly/39n7R3C)
+**Note: tiles downloading and resizing is much simpler now please do not follow the steps in the video and read the wiki instead**
 
-**Note: tiles downloading and resizing is much simpler now please do not follow the steps in the video and read the wiki**
+[video setup instructions courtesy of Built from Home](http://bit.ly/39n7R3C) (originally intended for the Yaapu Telemetry)
+
 
 ### Introduction to the Mapping Widget
 
@@ -51,6 +52,8 @@ If you'd like to use lower zoom levels simply do the searching at 1 level lower 
 
 - define min zoom -2 and max zoom 0 and start downloading
 
+**Note** Before downloading new tiles the download folders `"%UserProfile%/.GMapCatcher/sat_tiles/*"` and `"%UserProfile%/.GMapCatcher/100x100/sat_tiles/*"` can be cleaned to make sure you'll copy to the sd card only the required tiles. 
+
 **Note** 
 The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md) shows how to set a path and then download the area that would be included in a visual path. Shown below is an example 100km path. (thanks to Greg Covey for the example)
 > When you Shift+drag the map, then the area included in the visual download zone is queued for download, from the zoom level below the current view zoom level, to the visual download’s minimum zoom level as set
@@ -65,11 +68,15 @@ The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/
 
 Example **without** the 'Use different folder per map service' option checked:
 
-copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/111/222/333/s_444.png` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/111/222/333/s_444.png`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-2/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-1/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/*`
 
 Example **with** the 'Use different folder per map service' option checked:
 
-copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/111/222/333/s_444.png` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/111/222/333/s_444.png`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-2/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-1/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/*`
 
 folder structure should be something like
 
