@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/30294218/76712734-946a6500-671b-11ea-9fbc-6c779cf4d0b5.png)
 
-**Note: tiles downloading and resizing is much simpler now please do not follow the steps in the video and read the wiki instead**
+**Note: tiles downloading and resizing is much simpler now, please follow the wiki instructions**
 
 [video setup instructions courtesy of Built from Home](http://bit.ly/39n7R3C) (originally intended for the Yaapu Telemetry)
 
@@ -19,14 +19,10 @@ To switch between levels a radio channel must be assigned to the zoom toggle fun
 
 The basic steps are:
 - download tiles for the area at the required zoom level
-- process the tiles with mktiles.cmd
 - copy the tiles to the radio scard
 
 There are no limits to the number of sites and/or tiles that the widget can handle.
 The only limit is the size of the SD card.
-
-**Note**
-The provided mktiles.cmd script is for windows users only.
 
 ### Required software
 What you'll need:
