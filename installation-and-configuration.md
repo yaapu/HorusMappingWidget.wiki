@@ -6,7 +6,7 @@
 
 * Copy the contents of the [SD folder](https://github.com/yaapu/HorusMappingWidget/tree/master/HORUS/SD) to your radio SD Card.
 
-* Make sure you have the WIDGETS/YaapuMaps/cfg, WIDGEST/YaapuMaps/lib, WIDGEST/YaapuMaps/images and WIDGETS/YaapuMaps/sounds folders.
+* Make sure you have the WIDGETS/YaapuMaps/cfg, WIDGEST/YaapuMaps/lib, WIDGEST/YaapuMaps/images folders.
 
 **Note: Power cycle the radio to clear widget caches!**
 
