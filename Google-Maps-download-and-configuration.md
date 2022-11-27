@@ -1,8 +1,6 @@
-**Note: requires Horus Widget version >= 1.2.x**
-
 ### Required software
 - a recent version of [MissionPlanner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
-- the google map tiles resize tool /HORUS/TOOLS/gmapresizetool.zip
+- the google map tiles resize tool [gmapresizetool.zip](https://github.com/yaapu/HorusMappingWidget/blob/master/TOOLS/gmapresizetool.zip)
 
 ### Tiles downloading
 
@@ -45,18 +43,21 @@ User needs to select:
 - map type which has to be the same one used in MissionPlanner
 ![image](https://user-images.githubusercontent.com/30294218/104744536-4bc17500-574d-11eb-9f5d-9b28897e0009.png)
 - source folder will be automatically set to MissionPlanner download folder 
-- destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later.
+- destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later, please read the notes below!
+
+**Note: please double check your map tiles path:**
+- for Horus Widget version 2.0.0 or later use /WIDGETS/yaapu/images/maps
 
 Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder _C:\ProgramData\Mission Planner\gmapcache\TileDBv3\en\*_ before starting the map prefetch tool.
 
 ### Configuration
 
 Once the tiles are copied to the SD card it is necessary to run the Widget Config Tool and enable Google Maps support
-
-![image](https://user-images.githubusercontent.com/30294218/115159061-97a7f100-a091-11eb-939d-90ccd13e0094.png)
+![image](https://user-images.githubusercontent.com/30294218/104747737-28002e00-5751-11eb-8457-3a06d72d4d47.png)
 
 Zoom controls requires selecting a channel as "emulated wheel channel", moving a switch or a slider up/mid/down will control zoom.
 
 ## Please make sure you have a valid GPS sensor in OpenTX telemetry page, if not please do a sensor discovery!
+
 
 
