@@ -6,13 +6,13 @@
 
 * Copy the contents of the [SD folder](https://github.com/yaapu/HorusMappingWidget/tree/master/HORUS/SD) to your radio SD Card.
 
-* Make sure you have the SCRIPTS/YAAPU/CFG, SCRIPTS/YAAPU/LIB, SCRIPTS/YAAPU/IMAGES and WIDGETS/YaapuMaps folders.
+* Make sure you have the WIDGETS/YaapuMaps/cfg, WIDGEST/YaapuMaps/lib, WIDGEST/YaapuMaps/images and WIDGETS/YaapuMaps/sounds folders.
 
 **Note: Power cycle the radio to clear widget caches!**
 
 * Follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) to setup the script as an OpenTX full screen widget, at step 6 of "Mandatory steps" select "YaapuMaps" and you should be presented with the Yaapu Mapping widget main screen.
 
-* Follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget) to download and setup the maps
+* The Widgt support 2 MAPS providers, [GMAPCacther](https://github.com/yaapu/HorusMappingWidget/wiki/GMapCatcher-offline-tiles-downloading-and-setup) or [Google](https://github.com/yaapu/HorusMappingWidget/wiki/Google-Maps-download-and-configuration), the tiles download procedure differs, please check 
 
 The script is already compiled and only needs to be copied to the radio SD card. 
 
