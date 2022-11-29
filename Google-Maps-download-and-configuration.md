@@ -46,7 +46,7 @@ User needs to select:
 - destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later, please read the notes below!
 
 **Note: please double check your map tiles path:**
-- for Horus Widget version 2.0.0 or later use /WIDGETS/yaapu/images/maps
+- for Horus Widget version 2.0.0 or later use /IMAGES/yaapu/maps
 
 Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder _C:\ProgramData\Mission Planner\gmapcache\TileDBv3\en\*_ before starting the map prefetch tool.
 
