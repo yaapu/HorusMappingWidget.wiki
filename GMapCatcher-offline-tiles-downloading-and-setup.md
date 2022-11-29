@@ -28,7 +28,7 @@ The only limit is the size of the SD card.
 
 ### Required software
 What you'll need:
-- Custom [gmapcacther](https://github.com/yaapu/GMapCatcher/releases/download/yaapu-0.8.1.0/GMapCatcher-0.8.1.0.exe) for Yaapu Maaping Widgets with integrated tiles resizing to 100x100
+- Custom [gmapcacther](https://github.com/yaapu/GMapCatcher/releases) for Yaapu Maaping Widgets with integrated tiles resizing to 100x100
 
 ### Detailed configuration steps
 
