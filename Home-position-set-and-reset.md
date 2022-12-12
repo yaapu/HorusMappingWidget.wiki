@@ -10,3 +10,5 @@ The widget will monitor avg speed computed by GPS distance over time and as soon
 Home position can be reset by defining a home reset channel in the MIXERS page, ideally a one position switch like SJ
 
 ![image](https://user-images.githubusercontent.com/30294218/207025868-c807eae7-851a-4143-95ac-304a719955d7.png)
+
+![image](https://user-images.githubusercontent.com/30294218/207025728-fa8516da-b419-44a5-813a-5c105265cfa9.png)
