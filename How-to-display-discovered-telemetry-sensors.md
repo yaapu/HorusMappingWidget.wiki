@@ -4,7 +4,7 @@ Up to 10 user slots con be used to show **sensors** or **timers** on screen
 
 ![image](https://user-images.githubusercontent.com/30294218/76799958-e15d4280-67d2-11ea-801e-ef70287a568a.png)
 
-Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
+Sensors are defined in a lua file in the \WIDGEST\YaapuMaps\cfg folder.
 
 ### Sensor config type
 
@@ -19,7 +19,7 @@ The script looks for a file with the same name of the configuration file but end
 
 If the config file is modelname_maps.cfg the lua file has to named modelname_sensors_maps.lua.
 
-There's an example file [here](https://github.com/yaapu/HorusMappingWidget/blob/master/HORUS/SD/SCRIPTS/YAAPU/CFG/examples/yaapudev_sensors_maps.lua)
+There's an example file [here](https://github.com/yaapu/HorusMappingWidget/blob/master/HORUS/SD/WIDGETS/YaapuMaps/cfg/examples/modelname_sensors_maps.lua)
 
 File syntax is quite easy
 
