@@ -8,8 +8,8 @@ Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
 
 ### Sensor config type
 
-- per model
-- global profile 1, profile 2 and profile 3
+- per model: sensors config file is **modelname_sensors_maps.lua**, where modelname has to replaced with the actual model name (blank spaces in the name have to be trimmed)
+- global: profile 1, profile 2 and profile 3, sensor confing file name is **profile[1|2|3]_sensors_maps.lua**
 
 Per model config means the configured sensors will be used only by that specific model whereas profiles are shared between all models.
 
