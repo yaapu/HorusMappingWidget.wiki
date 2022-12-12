@@ -31,7 +31,7 @@ wait for download to complete, (time depends on the size of the area)
 ![image](https://user-images.githubusercontent.com/30294218/104741539-a527a500-5749-11eb-8175-9e48ab4816aa.png)
 
 ### Tiles resizing
-Unzip the resize tool /HORUS/TOOLS/gmapresizetool.zip
+Unzip the resize tool /TOOLS/gmapresizetool.zip
 
 ![image](https://user-images.githubusercontent.com/30294218/104741993-339c2680-574a-11eb-953a-c1f45907e3ab.png)
 
