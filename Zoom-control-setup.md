@@ -9,5 +9,3 @@ Zoom control requires setting up a 3 level radio channel in the MIXERS tab
 If zoom transitions are too fast please set the desired delay in the config menu
 
 ![image](https://user-images.githubusercontent.com/30294218/207025326-a3b33b49-a465-4270-ba6a-cdec32d0306f.png)
-
-![image](https://user-images.githubusercontent.com/30294218/207025728-fa8516da-b419-44a5-813a-5c105265cfa9.png)
