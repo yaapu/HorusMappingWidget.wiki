@@ -4,8 +4,6 @@ Zoom control requires setting up a 3 level radio channel in the MIXERS tab
  - CH31 by using a 3 position switch
  - CH32 by using trims
 
-![image](https://user-images.githubusercontent.com/30294218/207025868-c807eae7-851a-4143-95ac-304a719955d7.png)
-
 ![image](https://user-images.githubusercontent.com/30294218/207025033-23027e0e-0cd6-4e51-9501-0b24d3be39a3.png)
 
 If zoom transitions are too fast please set the desired delay in the config menu
