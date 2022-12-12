@@ -1,0 +1,12 @@
+At widget boot home position is not set.
+
+![image](https://user-images.githubusercontent.com/30294218/207032733-face8554-8df0-422f-8f44-a92a9321ad0d.png)
+
+The widget will monitor avg speed computed by GPS distance over time and as soon as it will fall below 0.5 m/s it will wait 10 seconds and then lock home.
+
+![image](https://user-images.githubusercontent.com/30294218/207034421-02a089ca-9c2b-44c8-984f-2d140c59676d.png)
+
+
+Home position can be reset by defining a home reset channel in the MIXERS page, ideally a one position switch like SJ
+
+![image](https://user-images.githubusercontent.com/30294218/207025868-c807eae7-851a-4143-95ac-304a719955d7.png)
