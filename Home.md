@@ -1,14 +1,16 @@
-**Check the [releases](https://github.com/yaapu/HorusMappingWidget/releases) section for latest versions**
+If you like this project support it!
+
+[![donate](https://user-images.githubusercontent.com/30294218/61724877-16fa7a80-ad6f-11e9-80de-9771e0b820ae.png)](https://paypal.me/yaapu)
 
 # Yaapu Horus Mapping Widget for iNAV/Betaflight
+
+**Check the [releases](https://github.com/yaapu/HorusMappingWidget/releases) section for latest versions**
 
 Offline GPS Mapping Widget for Horus and T16 radios.
 
 It supports Ardupilot, iNAV, Betaflight, Crossfire and whatever FC or firmware that can send GPS info to OpenTX
 
 ![image](https://user-images.githubusercontent.com/30294218/204130618-06812eeb-98ab-49e3-8f6d-bc0357c7aebf.png)
-
-
 
 For basic functionality it only requires a **GPS sensor**.
 
@@ -28,11 +30,3 @@ Up to 10 user selected sensor values can be displayed on screen
 ![image](https://user-images.githubusercontent.com/30294218/204130724-367bbc8c-490a-4365-b270-f92f78e9caad.png)
 
 ![image](https://user-images.githubusercontent.com/30294218/204130835-7dd48f63-028f-4232-90af-2cbd58c47f69.png)
-
-## Donation
-
-This project is free and will always be.
-
-If you like it you can support it by making a donation!
-
-[![donate](https://user-images.githubusercontent.com/30294218/61724877-16fa7a80-ad6f-11e9-80de-9771e0b820ae.png)](https://paypal.me/yaapu)
