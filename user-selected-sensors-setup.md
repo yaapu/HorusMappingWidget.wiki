@@ -6,6 +6,13 @@ Up to 10 user slots con be used to show **sensors** or **timers** on screen
 
 Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
 
+### Sensor config type
+
+- per model
+- global profile 1, profile 2 and profile 3
+
+Per model config means the configured sensors will be used only by that specific model whereas profiles are shared between all models.
+
 ### Sensors file name and syntax
 
 The script looks for a file with the same name of the configuration file but ending in **_sensors_maps.lua**.
