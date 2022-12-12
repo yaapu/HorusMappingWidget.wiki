@@ -12,7 +12,7 @@ If zoom transitions are too fast please set the desired delay in the config menu
 
 ## Restricting the zoom levels to a specific subset
 
-By using the [sensors config file]() zoom levels can be restricted to a specific subset.
+By using the [sensors config file](https://github.com/yaapu/HorusMappingWidget/wiki/How-to-display-discovered-telemetry-sensors) zoom levels can be restricted to a specific subset.
 
 `````
 ----------------------------------------
