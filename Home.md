@@ -6,6 +6,11 @@ If you like this project support it!
 
 **Check the [releases](https://github.com/yaapu/HorusMappingWidget/releases) section for latest versions**
 
+Supports the following map downloaders:
+ - GMapCatcher
+ - QGIS
+ - Mission Planner
+
 Supports OpenTX 2.3 and EdgeTX 2.11 or later
 
 Offline GPS Mapping Widget for:
